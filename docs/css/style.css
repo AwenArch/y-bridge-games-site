@@ -197,6 +197,25 @@ figcaption .caps { color: var(--teal); margin-right: 8px; font-size: 0.75rem; }
   color: var(--teal);
 }
 
+/* Beta date, itch.io button and trailer. */
+.beta-date {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
+  margin: 24px 0 18px; padding: 12px 0;
+  border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
+}
+.beta-date .caps { color: var(--teal); font-size: 0.8rem; }
+.beta-date time { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.1; }
+.button {
+  display: inline-block;
+  background: var(--ink); color: var(--ivory);
+  border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--teal);
+  padding: 12px 20px; font-size: 0.95rem; text-decoration: none;
+}
+.button:hover { background: var(--teal); border-color: var(--teal); color: var(--ivory); box-shadow: 4px 4px 0 var(--ink); }
+.note { font-size: 0.85rem; color: var(--soft); margin-top: 14px; }
+.trailer { padding: 36px 0 40px; border-top: 1px solid var(--ink); }
+.trailer video { display: block; width: 100%; height: auto; background: var(--ground); border: 1px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); }
+
 .numbered { list-style: none; padding: 0; margin: 28px 0 0; border-top: 2px solid var(--ink); }
 .numbered li {
   display: grid;
