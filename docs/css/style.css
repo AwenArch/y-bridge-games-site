@@ -213,6 +213,8 @@ figcaption .caps { color: var(--teal); margin-right: 8px; font-size: 0.75rem; }
 }
 .button:hover { background: var(--teal); border-color: var(--teal); color: var(--ivory); box-shadow: 4px 4px 0 var(--ink); }
 .note { font-size: 0.85rem; color: var(--soft); margin-top: 14px; }
+.beta-now { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.1; }
+.itch-embed { display: block; width: 100%; max-width: 552px; height: 167px; margin-top: 18px; border: 1px solid var(--ink); }
 .trailer { padding: 36px 0 40px; border-top: 1px solid var(--ink); }
 .trailer video { display: block; width: 100%; height: auto; background: var(--ground); border: 1px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); }
 
