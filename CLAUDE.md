@@ -16,7 +16,7 @@ Follow the studio standard in `~/YBridge/docs/CRAFT_STANDARD.md`. Y-Bridge relea
 - **Real content only:** real screenshots, footage, art, numbers and links. No stock photos, AI images, or made-up quotes, reviews or player counts.
 - **Words in Zac's voice:** no hype words. Claude drafts, marks it `DRAFT`, and Zac approves.
 - **Accessible:** colorblind-friendly colors, never color alone, readable text, alt text on every image, works without heavy scripts.
-- Before each push, run the standard's slop check for the website: leftovers, every word, screenshots of every page at phone and desktop sizes, image sources, and every link.
+- Before each push, run the standard's slop check for the website: leftovers, every word, screenshots of every page at phone and desktop sizes, image sources, and every link. Save the result as `checks/slop-check-<date>.md` (outside `docs/`, so it isn't published).
 
 ## Copyright
 
