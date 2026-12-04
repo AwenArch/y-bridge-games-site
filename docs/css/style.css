@@ -30,7 +30,7 @@
   /* Ink & Ivory (light version) */
   --ivory: #F7F3EA;
   --ink: #1F2A36;
-  --teal: #2F7F8A;
+  --teal: #2C7882;     /* 4.6:1 on ivory, enough for small text (was #2F7F8A, 4.19:1) */
   --soft: #5B6673;     /* ink at reduced strength, for captions */
   /* Brass & Charcoal, for previews of the dark logo */
   --ground: #1A1D24;

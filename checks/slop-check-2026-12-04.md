@@ -15,7 +15,9 @@ Checked against `~/YBridge/docs/CRAFT_STANDARD.md` (website version). Pages: hom
 - **Phone and desktop.** All four pages lay out cleanly at both sizes.
 - **Accessibility.** Every content image has alt text. Links are underlined, so they don't rely on color alone. Body text contrast is 13:1.
 
-## Fix (small)
+## Fix (small): both fixed the same day
+
+Fixed on 4 December 2026. The 404 menu no longer marks a page. Teal is now `#2C7882` (4.6:1), which looks almost the same.
 
 1. **The 404 page menu underlines "Shardfall"** as if you were on that page (`docs/404.html`, `aria-current="page"`). Remove it.
 2. **Teal text is slightly too light for small text.** Teal `#2F7F8A` on ivory is 4.19:1. Small text needs 4.5:1. This affects body links and small labels ("01", "PLATE I"). A slightly darker teal would pass. Large headings are fine as they are. Teal is a brand color, so this is Zac's call.
