@@ -24,6 +24,8 @@ Fixed on 4 December 2026. The 404 menu no longer marks a page. Teal is now `#2C7
 
 ## Zac's calls
 
+Decided on 4 December 2026: item 3, the site now uses `Copyright © Y-Bridge Games LLC`. Item 4, Kaelor and Aether stay; they are listed in Shardfall's Identity section. Items 5 and 6 are still open.
+
 3. **The copyright line** reads `© 2026 Y-Bridge Games LLC.` The studio rule is `Copyright © Y-Bridge Games LLC`. Should the site match the rule?
 4. **"Kaelor" and "Aether"** match the studio standard's list of generic fantasy names ("Kael", "Aether-anything"). They are Shardfall's own lore, so the choice is Zac's:
    - Keep them and list them under "words we use" in Shardfall's Identity section.
