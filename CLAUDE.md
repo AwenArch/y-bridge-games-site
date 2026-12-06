@@ -20,4 +20,4 @@ Follow the studio standard in `~/YBridge/docs/CRAFT_STANDARD.md`. Y-Bridge relea
 
 ## Copyright
 
-Use `Copyright © Y-Bridge Games LLC`.
+Use `Copyright © 2026 Y-Bridge Games LLC`.
