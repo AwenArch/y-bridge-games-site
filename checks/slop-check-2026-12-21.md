@@ -2,7 +2,7 @@
 
 Checked against `~/YBridge/docs/CRAFT_STANDARD.md` (website version) before publishing the skip link fix (commit `173d6a3`). Pages: home, About, Press kit, 404. Checked the local files in `docs/` (the version that will go live), served on this Mac and viewed at phone (375 px) and desktop (1440 px) sizes.
 
-**Result: the site passes.** Nothing needs fixing before the push. Two of Zac's calls from earlier checks are still open (below).
+**Result: the site passes.** Nothing needs fixing before the push. One of Zac's calls from earlier checks is still open (below).
 
 ## What changed since the last check (5 December)
 
@@ -17,7 +17,7 @@ One line in `css/style.css`: the "Skip to content" link keeps its ivory text on 
 - **Image sources.** No image files changed since the last check.
 - **Links.** Every local file and page anchor exists. All 7 outside addresses load (itch.io page and widget, Discord, Bluesky, X, YouTube, Instagram).
 
-## Zac's calls (still open from 4 December)
+## Zac's calls (from 4 December)
 
-5. **No record of where the site's images came from.** Rule 19 asks for a credits file. Zac, please confirm where `key-art.jpg` came from, then Claude can add `CREDITS.md` at the repo root.
+5. **No record of where the site's images came from.** Done later the same day: Zac confirmed the key art's source and approved the images and trailer. See `CREDITS.md`.
 6. **Dated content.** The "Work in progress" screenshots and the trailer poster announcing "Monday 23 November 2026" are the same files as before. Swap in newer ones when they exist.
