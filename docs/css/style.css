@@ -120,7 +120,7 @@ p { margin: 0 0 1em; }
 .nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 0.85rem; }
 .nav a { color: var(--ink); text-decoration: none; padding: 2px 0; border-bottom: 2px solid transparent; }
 .nav a:hover { color: var(--teal); }
-.nav a[aria-current="page"] { border-bottom-color: var(--teal); }
+.nav a[aria-current] { border-bottom-color: var(--teal); }
 
 /* The thin "issue line" under the header. */
 .issue {
@@ -300,6 +300,7 @@ figcaption .caps { color: var(--teal); margin-right: 8px; font-size: 0.75rem; }
 @media (min-width: 800px) { .site-footer .wrap { grid-template-columns: 1fr auto; align-items: end; } }
 .site-footer a { color: var(--ivory); }
 .site-footer a:hover { text-decoration: none; }
+.site-footer a:focus-visible { outline-color: var(--ivory); }  /* teal is only 2.85:1 on ink */
 .site-footer .big { font-size: 1.2rem; margin: 0 0 8px; }
 .social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .copyright { margin: 10px 0 0; opacity: 0.75; }

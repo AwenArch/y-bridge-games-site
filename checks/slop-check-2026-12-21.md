@@ -21,3 +21,26 @@ One line in `css/style.css`: the "Skip to content" link keeps its ivory text on 
 
 5. **No record of where the site's images came from.** Done later the same day: Zac confirmed the key art's source and approved the images and trailer. See `CREDITS.md`.
 6. **Dated content.** The "Work in progress" screenshots and the trailer poster announcing "Monday 23 November 2026" are the same files as before. Swap in newer ones when they exist.
+
+---
+
+# Second check, same day: footer outline and menu label
+
+Checked before publishing two small accessibility fixes. All four pages were served from `docs/` on this Mac.
+
+**Result: the site passes.** The slop-reviewer said SHIP.
+
+## What changed
+
+- **Footer links** get an ivory outline when reached with the keyboard. The teal one was 2.85:1 on ink, and 3:1 is needed. Ivory is 13.14:1.
+- **The "Shardfall" menu link** on the home page is now labelled `location` instead of `page` for screen readers, because it jumps to a section. It looks the same.
+
+## What passed
+
+- **The fixes.** Tabbed through the footer links in a browser: the ivory outline shows. The teal underline still shows under Shardfall, About and Press on their own pages.
+- **Leftovers.** No "lorem", "placeholder", "TODO" or "FIXME", and no `ph_` files.
+- **Words and images.** None changed since the check above, so they were not read again line by line.
+- **Phone and desktop.** Screenshots of the top of every page at 375 px and 1440 px look right. At phone size no page runs off the side. The big "Shardfall" title also fits at 320 px.
+- **Links.** Every local file and page anchor exists, and every outside address loads.
+
+Not tested with a screen reader.
